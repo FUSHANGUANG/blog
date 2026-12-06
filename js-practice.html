@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript入门实战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="logo">前端学习笔记</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#cases">实战案例</a></li>
+                <li><a href="#contact">留言板</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 横幅区域 -->
+    <section class="banner" id="home">
+        <div class="banner-text">
+            <h1>JavaScript 入门实战</h1>
+            <p>脚本语言 - 赋予网页交互能力</p>
+            <button id="viewBtn">查看详情</button>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about">
+        <h2>关于本笔记</h2>
+        <div class="avatar"></div>
+        <div class="about-content">
+            <p>本笔记以实战驱动JavaScript入门学习，涵盖变量、数据类型、DOM操作、事件处理、本地存储等核心知识点。通过小案例手把手教学，帮助初学者理解JS的运行逻辑，掌握网页交互的实现方式。</p>
+        </div>
+    </section>
+
+    <!-- 实战案例 -->
+    <section id="cases">
+        <h2>核心实战案例</h2>
+        <div class="card-box">
+            <div class="card">
+                <h3>DOM操作</h3>
+                <p>获取元素(getElementById/querySelector)、修改样式/内容、创建/删除节点，实现页面动态更新。</p>
+            </div>
+            <div class="card">
+                <h3>事件处理</h3>
+                <p>点击/鼠标/键盘事件绑定，事件冒泡与捕获，事件委托优化性能，实现交互响应。</p>
+            </div>
+            <div class="card">
+                <h3>本地存储</h3>
+                <p>localStorage/sessionStorage的使用，数据增删改查，实现页面数据持久化。</p>
+            </div>
+            <div class="card">
+                <h3>条件与循环</h3>
+                <p>if/switch条件判断，for/while循环遍历，实现逻辑分支与批量处理数据。</p>
+            </div>
+            <div class="card">
+                <h3>函数封装</h3>
+                <p>函数声明/表达式、参数传递、返回值，封装可复用的功能模块，提升代码复用性。</p>
+            </div>
+            <div class="card">
+                <h3>定时器</h3>
+                <p>setTimeout/setInterval的使用，实现延迟执行与定时刷新，制作倒计时/轮播效果。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能进度 -->
+    <section>
+        <h2>学习进度</h2>
+        <div class="skill-bar">
+            <div class="bar">
+                <span>DOM操作</span>
+                <div class="progress" data-width="88%"></div>
+            </div>
+            <div class="bar">
+                <span>事件处理</span>
+                <div class="progress" data-width="85%"></div>
+            </div>
+            <div class="bar">
+                <span>本地存储</span>
+                <div class="progress" data-width="90%"></div>
+            </div>
+            <div class="bar">
+                <span>函数封装</span>
+                <div class="progress" data-width="82%"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言板 -->
+    <section class="contact" id="contact">
+        <h2>留言板</h2>
+        <input type="text" id="msgInput" placeholder="分享你的JavaScript学习心得...">
+        <button id="sendMsg">提交留言</button>
+        <div id="msgList"></div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2025 前端学习笔记 - JavaScript实战篇 版权所有</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

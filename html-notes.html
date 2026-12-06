@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML学习笔记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="logo">前端学习笔记</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#notes">笔记内容</a></li>
+                <li><a href="#contact">留言板</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 横幅区域 -->
+    <section class="banner" id="home">
+        <div class="banner-text">
+            <h1>HTML 学习笔记</h1>
+            <p>超文本标记语言 - 构建网页的基础</p>
+            <button id="viewBtn">查看详情</button>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about">
+        <h2>关于本笔记</h2>
+        <div class="avatar"></div>
+        <div class="about-content">
+            <p>本笔记专注于HTML核心知识点梳理，包含标签语义化、表单设计、多媒体嵌入、结构化页面搭建等内容。适合前端初学者系统学习HTML基础，理解网页的骨架构建逻辑，掌握规范的标签使用方式。</p>
+        </div>
+    </section>
+
+    <!-- 笔记内容 -->
+    <section id="notes">
+        <h2>核心知识点</h2>
+        <div class="card-box">
+            <div class="card">
+                <h3>文档结构</h3>
+                <p>HTML5标准文档结构：DOCTYPE声明、html根标签、head元信息、body内容区，语义化文档结构提升可读性和SEO。</p>
+            </div>
+            <div class="card">
+                <h3>文本标签</h3>
+                <p>标题(h1-h6)、段落(p)、强调(em/strong)、列表(ul/ol/dl)等标签的语义化使用场景。</p>
+            </div>
+            <div class="card">
+                <h3>表单元素</h3>
+                <p>input系列(文本、密码、单选、复选)、select下拉框、textarea文本域、button按钮的使用与属性配置。</p>
+            </div>
+            <div class="card">
+                <h3>多媒体嵌入</h3>
+                <p>img图片(alt属性必加)、audio音频、video视频标签的属性配置与兼容性处理。</p>
+            </div>
+            <div class="card">
+                <h3>链接与导航</h3>
+                <p>a标签的href属性(绝对/相对路径)、target属性(_blank/_self)、锚点链接实现页面内跳转。</p>
+            </div>
+            <div class="card">
+                <h3>语义化标签</h3>
+                <p>header/footer/article/section等HTML5新标签，替代div提升页面结构语义。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能进度 -->
+    <section>
+        <h2>学习进度</h2>
+        <div class="skill-bar">
+            <div class="bar">
+                <span>基础标签掌握</span>
+                <div class="progress" data-width="95%"></div>
+            </div>
+            <div class="bar">
+                <span>表单开发</span>
+                <div class="progress" data-width="85%"></div>
+            </div>
+            <div class="bar">
+                <span>语义化结构</span>
+                <div class="progress" data-width="90%"></div>
+            </div>
+            <div class="bar">
+                <span>多媒体应用</span>
+                <div class="progress" data-width="80%"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言板 -->
+    <section class="contact" id="contact">
+        <h2>留言板</h2>
+        <input type="text" id="msgInput" placeholder="分享你的HTML学习心得...">
+        <button id="sendMsg">提交留言</button>
+        <div id="msgList"></div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2025 前端学习笔记 - HTML篇 版权所有</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

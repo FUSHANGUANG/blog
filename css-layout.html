@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS布局技巧</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="logo">前端学习笔记</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#skills">布局技巧</a></li>
+                <li><a href="#level">掌握程度</a></li>
+                <li><a href="#contact">留言板</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 横幅区域 -->
+    <section class="banner" id="home">
+        <div class="banner-text">
+            <h1>CSS 布局技巧</h1>
+            <p>层叠样式表 - 掌控网页的布局与样式</p>
+            <button id="viewBtn">查看详情</button>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about">
+        <h2>关于本笔记</h2>
+        <div class="avatar"></div>
+        <div class="about-content">
+            <p>本笔记聚焦CSS核心布局技巧，涵盖传统盒模型、Flex弹性布局、Grid网格布局、响应式设计等内容。通过实战案例讲解不同布局方案的适用场景，帮助开发者快速掌握网页布局的核心逻辑。</p>
+        </div>
+    </section>
+
+    <!-- 布局技巧 -->
+    <section id="skills">
+        <h2>核心布局技巧</h2>
+        <div class="card-box">
+            <div class="card">
+                <h3>盒模型</h3>
+                <p>标准盒模型与IE盒模型的区别，box-sizing属性控制盒模型计算方式，margin/padding/border的应用技巧。</p>
+            </div>
+            <div class="card">
+                <h3>Flex弹性布局</h3>
+                <p>容器属性(flex-direction/justify-content/align-items)与项目属性，快速实现水平垂直居中、等分布局。</p>
+            </div>
+            <div class="card">
+                <h3>Grid网格布局</h3>
+                <p>二维网格系统，row/column定义行列，grid-template-areas实现复杂布局，适合页面整体规划。</p>
+            </div>
+            <div class="card">
+                <h3>浮动布局</h3>
+                <p>float属性的使用与清除浮动(clearfix)，适合传统图文混排、多列布局场景。</p>
+            </div>
+            <div class="card">
+                <h3>定位布局</h3>
+                <p>static/relative/absolute/fixed<!-- /sticky -->定位的区别与应用，实现元素精准定位。</p>
+            </div>
+            <div class="card">
+                <h3>响应式设计</h3>
+                <p>媒体查询(@media)、rem/em单位、viewport配置，适配不同尺寸设备的布局方案。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能进度 -->
+    <section id="level">
+        <h2>掌握程度</h2>
+        <div class="skill-bar">
+            <div class="bar">
+                <span>Flex布局</span>
+                <div class="progress" data-width="92%"></div>
+            </div>
+            <div class="bar">
+                <span>Grid布局</span>
+                <div class="progress" data-width="85%"></div>
+            </div>
+            <div class="bar">
+                <span>响应式设计</span>
+                <div class="progress" data-width="88%"></div>
+            </div>
+            <div class="bar">
+                <span>定位布局</span>
+                <div class="progress" data-width="90%"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言板 -->
+    <section class="contact" id="contact">
+        <h2>留言板</h2>
+        <input type="text" id="msgInput" placeholder="分享你的CSS布局心得...">
+        <button id="sendMsg">提交留言</button>
+        <div id="msgList"></div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2025 前端学习笔记 - CSS布局篇 版权所有</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

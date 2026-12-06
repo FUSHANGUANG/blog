@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客 - 记录成长与生活</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 头部导航 -->
+    <header>
+        <div class="logo">个人博客</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#blog">博客文章</a></li>
+                <li><a href="#skill">技能展示</a></li>
+                <li><a href="#interesting">兴趣爱好</a></li>
+                <li><a href="#share">资料分享</a></li>
+                <li><a href="#contact">留言板</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- 主页banner -->
+    <section id="home" class="banner">
+        <div class="banner-text">
+            <h1>欢迎来到我的个人博客</h1>
+            <p>保持热爱，奔赴山海 | 学习 · 记录 · 成长</p>
+            <button id="viewBtn" type="button">查看更多</button>
+        </div>
+    </section>
+    <div id="left" class="">
+        <!-- 关于我 -->
+        <section id="about" class="about">
+            <h2>关于我</h2>
+            <div class="about-content">
+                <div class="avatar"></div>
+                <p>我是一名热爱编程、喜欢记录生活的学习者，专注于前端开发、网页设计与技术分享。
+                    <br>积极向上，持续学习，不断进步！
+                </p>
+            </div>
+        </section>
+
+        <!-- 博客文章 -->
+        <section id="blog" class="blog">
+            <h2>博客文章</h2>
+            <div class="card-box">
+                <div class="card"><a href="html-notes.html" target="_blank">HTML学习笔记</a></div>
+                <div class="card"><a href="css-layout.html" target="_blank">CSS布局技巧</a></div>
+                <div class="card"><a href="js-practice.html" target="_blank">JavaScript入门实战</a></div>
+                <!-- <div class="card1"><a href="https://www.yuanshen.com/#/" target="_blank"><img src="yuansheng.jpg" alt="原神"
+                        style="width:50px;height:50px"></a></div> -->
+            </div>
+        </section>
+
+        <!-- 技能 -->
+        <section id="skill" class="skill">
+            <h2>我的技能</h2>
+            <div class="skill-bar">
+                <div class="bar">
+                    <span>HTML <em style="float:right">95%</em></span>
+                    <div class="progress" data-width="95%"></div>
+                </div>
+                <div class="bar">
+                    <span>CSS <em style="float:right">90%</em></span>
+                    <div class="progress" data-width="90%"></div>
+                </div>
+                <div class="bar">
+                    <span>JavaScript <em style="float:right">85%</em></span>
+                    <div class="progress" data-width="85%"></div>
+                </div>
+            </div>
+        </section>
+        <section id="interesting" class="">
+            <h2>游戏</h2>
+            <div class="card-box">
+                <div class="card1"><a href="https://www.yuanshen.com/" target="_blank"><img src="./img/yuansheng.jpg"
+                            alt="原神" style="width:50px;height:50px; border-radius: 8px;"></a></div>
+                <div class="card1"><a href="https://mc.kurogames.com/" target="_blank"><img src="./img/mingchao.jpg"
+                            alt="鸣潮" style="width:50px;height:50px; border-radius: 8px;"></a></div>
+            </div>
+            <br><br>
+            <h2 style="color: red; font-family: 隶书;">精彩瞬间</h2>
+            <div class="card-box">
+                <video style="border-radius: 10px;" poster="./img/CODEVEINⅡ.jpg" autoplay width="800px" height="500px"
+                    controls="controls">
+                    <source src="./img/CODEVEINII.mp4" type="video/mp4">
+                    播放失败！
+                </video>
+            </div>
+        </section>
+    </div>
+    <div id="right">
+        <br><br><br><br>
+        <!-- 日历表容器 -->
+        <div class="calendar-card">
+            <div class="calendar-header">
+                <button class="calendar-btn" id="prevMonth">‹</button>
+                <h3 class="calendar-title" id="calendarTitle"></h3>
+                <button class="calendar-btn" id="nextMonth">›</button>
+            </div>
+            <!-- 星期表头 -->
+            <div class="calendar-week">
+                <span class="week-item">日</span>
+                <span class="week-item">一</span>
+                <span class="week-item">二</span>
+                <span class="week-item">三</span>
+                <span class="week-item">四</span>
+                <span class="week-item">五</span>
+                <span class="week-item">六</span>
+            </div>
+            <!-- 日期格子容器 -->
+            <div class="calendar-days" id="calendarDays"></div>
+        </div>
+        <br><br>
+        <!-- 实时时钟模块 -->
+        <div class="clock-box">
+            <div class="clock-time" id="clockTime"></div>
+            <div class="clock-date" id="clockDate"></div>
+        </div>
+        <!-- <br>
+        <h2 style="text-align: center; color: red; font-family: 隶书;">流年留影</h2> -->
+        <img src="./img/CodeVeinyutang.jpg" alt="" class="zoom-img" style="width:100%; border-radius: 8px;">
+        <br><br>
+        <img src="./img/CodeVeinjiejie.jpg" alt="" class="zoom-img" style="width:100%; border-radius: 8px;">
+        <br><br>
+        <img src="./img/CODEVEINⅡkewang.jpg" alt="" class="zoom-img" style="width:100%; border-radius: 8px;">
+        <br><br>
+        <img src="./img/CODEVEINⅡfengyin.jpg" alt="" class="zoom-img" style="width:100%; border-radius: 8px;">
+        <div class="img-modal" id="imgModal">
+            <img src="" class="modal-img" id="modalImg">
+        </div>
+    </div>
+    <div style="clear: both;"></div>
+
+    <!-- 轮播图 -->
+    <div class="box" id="share">
+        <div class="word">
+            <h1>资料分享</h1>
+            <p>从基础到进阶，总有一部课程适合你。</p>
+            <p></p>
+        </div>
+        <div class="slide">
+            <a class="web" href="" target="_blank">
+                <img style="transform: scale(1);" class="imgp" src="./img/1.avif" alt="">
+            </a>
+            <a href="javascript:;" class="prev">&lt;</a>
+            <a href="javascript:;" class="next">&gt;</a>
+            <ul class="btn">
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- 留言板 -->
+    <section id="contact" class="contact">
+        <h2>留言板</h2>
+        <label for="msgInput" style="display: block; margin-bottom: 8px;">写下你的留言：</label>
+        <input type="text" id="msgInput" placeholder="写下你的留言...">
+        <button id="sendMsg" type="button">提交留言</button>
+        <div id="msgList"></div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2025 个人博客 | 积极成长 · 热爱生活</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
